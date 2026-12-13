@@ -137,9 +137,9 @@ data class AboutContributor(
 object AboutContributors {
     val lead: AboutContributor =
         AboutContributor(
-            name = "Mo Agamy",
+            name = "Shin Forger",
             role = AboutContributorRole.CREATOR,
-            githubHandle = "mostafaalagamy",
+            githubHandle = "lyliaxyz",
             sponsorUrl = "https://buymeacoffee.com/mostafaalagamy",
             avatarShape = AboutAvatarShape.COOKIE_9_SIDED,
             favoriteSongVideoId = "Mh2JWGWvy_Y",
